@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معتني | خدمات التنظيف الاحترافية</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/12/15/23/20251215230835-WWNHE67W.js" defer></script>
+    <style>
+        * {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 50%, #0369a1 100%);
+        }
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .pulse-animation {
+            animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            animation: sparkle 2s ease-in-out infinite;
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center">
+                        <span class="text-white text-2xl">✨</span>
+                    </div>
+                    <span class="text-2xl font-bold text-sky-600">معتني</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-sky-600 transition font-medium">الرئيسية</a>
+                    <a href="#services" class="text-gray-700 hover:text-sky-600 transition font-medium">خدماتنا</a>
+                    <a href="#features" class="text-gray-700 hover:text-sky-600 transition font-medium">مميزاتنا</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-sky-600 transition font-medium">آراء العملاء</a>
+                    <a href="#contact" class="gradient-bg text-white px-6 py-3 rounded-full hover:opacity-90 transition font-medium">تواصل معنا</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-gray-700">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#home" class="block text-gray-700 hover:text-sky-600 py-2">الرئيسية</a>
+                <a href="#services" class="block text-gray-700 hover:text-sky-600 py-2">خدماتنا</a>
+                <a href="#features" class="block text-gray-700 hover:text-sky-600 py-2">مميزاتنا</a>
+                <a href="#testimonials" class="block text-gray-700 hover:text-sky-600 py-2">آراء العملاء</a>
+                <a href="#contact" class="block gradient-bg text-white px-6 py-3 rounded-full text-center">تواصل معنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg hero-pattern min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!-- Dark overlay for better text visibility -->
+        <div class="absolute inset-0 bg-gradient-to-br from-sky-800/30 to-sky-900/40"></div>
+        <div class="sparkle" style="top: 20%; right: 10%;"></div>
+        <div class="sparkle" style="top: 40%; right: 80%; animation-delay: 0.5s;"></div>
+        <div class="sparkle" style="top: 60%; right: 30%; animation-delay: 1s;"></div>
+        <div class="sparkle" style="top: 80%; right: 70%; animation-delay: 1.5s;"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white" style="opacity: 1 !important; transform: none !important;">
+                    <span class="inline-block bg-white/30 backdrop-blur-sm px-4 py-2 rounded-full text-sm mb-6 font-bold drop-shadow-lg">🏆 الأفضل في المملكة العربية السعودية</span>
+                    <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight drop-shadow-lg" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.3);">
+                        بيتك يستاهل
+                        <span class="block text-yellow-300 drop-shadow-lg">العناية الكاملة</span>
+                    </h1>
+                    <p class="text-xl text-white mb-8 leading-relaxed drop-shadow-md" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.3);">
+                        نقدم لك خدمات تنظيف احترافية بأيدي سعودية ماهرة. نوصلك وين ما كنت في المملكة، ونخلي بيتك يلمع!
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="bg-white text-sky-600 px-8 py-4 rounded-full font-bold hover:bg-yellow-300 hover:text-sky-700 transition transform hover:scale-105">
+                            احجز الحين 🚀
+                        </a>
+                        <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-sky-600 transition">
+                            تعرف على خدماتنا
+                        </a>
+                    </div>
+                    <div class="mt-12 flex items-center gap-8">
+                        <div class="text-center">
+                            <span class="block text-4xl font-black">+5000</span>
+                            <span class="text-white/80">عميل سعيد</span>
+                        </div>
+                        <div class="w-px h-12 bg-white/30"></div>
+                        <div class="text-center">
+                            <span class="block text-4xl font-black">+10</span>
+                            <span class="text-white/80">سنوات خبرة</span>
+                        </div>
+                        <div class="w-px h-12 bg-white/30"></div>
+                        <div class="text-center">
+                            <span class="block text-4xl font-black">⭐ 4.9</span>
+                            <span class="text-white/80">تقييم العملاء</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative hidden md:block">
+                    <div class="float-animation">
+                        <div class="bg-white/20 backdrop-blur-sm rounded-3xl p-8 relative">
+                            <div class="text-9xl text-center mb-4">🧹</div>
+                            <div class="absolute -top-4 -right-4 bg-yellow-400 text-sky-900 px-4 py-2 rounded-full font-bold pulse-animation">
+                                خصم 20%
+                            </div>
+                            <div class="absolute -bottom-4 -left-4 bg-white text-sky-600 px-4 py-2 rounded-full font-bold shadow-lg">
+                                أول طلب مجاني! 🎁
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#f9fafb"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-sky-100 text-sky-600 px-4 py-2 rounded-full text-sm font-medium mb-4">خدماتنا</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-4">كل اللي تحتاجه في مكان واحد</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">نقدم لك باقة متكاملة من خدمات التنظيف بأعلى معايير الجودة</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🏠</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف المنازل</h3>
+                    <p class="text-gray-600 mb-4">ننظف بيتك من الألف للياء، غرف النوم، الصالة، المطبخ، وكل زاوية تحتاج عناية</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 299 ريال ←</span>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🏢</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف المكاتب</h3>
+                    <p class="text-gray-600 mb-4">نحافظ على نظافة مكتبك أو شركتك بشكل دوري عشان تركز على شغلك</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 499 ريال ←</span>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🛋️</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف الكنب والسجاد</h3>
+                    <p class="text-gray-600 mb-4">نرجع الكنب والسجاد مثل الجديد بأحدث الأجهزة والمنظفات العالمية</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 199 ريال ←</span>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🪟</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف الواجهات والزجاج</h3>
+                    <p class="text-gray-600 mb-4">نخلي الزجاج يشف مثل الكريستال، سواء بيتك أو عمارتك أو شركتك</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 399 ريال ←</span>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">❄️</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف المكيفات</h3>
+                    <p class="text-gray-600 mb-4">نغسل ونعقم مكيفاتك عشان هوا نظيف وصحي لك ولأهلك</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 149 ريال ←</span>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card bg-white rounded-3xl p-8 shadow-lg transition duration-300 cursor-pointer border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">💧</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">تنظيف الخزانات</h3>
+                    <p class="text-gray-600 mb-4">نغسل ونعقم خزانات المياه بمواد آمنة ومعتمدة من الصحة</p>
+                    <span class="text-sky-600 font-medium">يبدأ من 249 ريال ←</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-sky-100 text-sky-600 px-4 py-2 rounded-full text-sm font-medium mb-4">ليش معتني؟</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-4">نتميز عن غيرنا</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">اخترنا لأننا نهتم بكل تفصيلة ونحرص على رضاك</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-sky-100 to-sky-200 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <span class="text-4xl">👨‍🔧</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">فريق سعودي محترف</h3>
+                    <p class="text-gray-600">عمالة سعودية مدربة على أعلى مستوى</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-green-100 to-green-200 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <span class="text-4xl">🌿</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">مواد صديقة للبيئة</h3>
+                    <p class="text-gray-600">منظفات آمنة على صحتك وعائلتك</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-yellow-100 to-yellow-200 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <span class="text-4xl">⏰</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">مواعيد مرنة</h3>
+                    <p class="text-gray-600">نشتغل في الوقت اللي يناسبك</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-purple-100 to-purple-200 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                        <span class="text-4xl">💯</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">ضمان الجودة</h3>
+                    <p class="text-gray-600">ما ترضى؟ نرجع ننظف مجاناً!</p>
+                </div>
+            </div>
+            <!-- Trust Badges -->
+            <div class="mt-16 bg-gray-50 rounded-3xl p-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-70">
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🏅</div>
+                        <span class="text-gray-600 text-sm">معتمدين من وزارة التجارة</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">🛡️</div>
+                        <span class="text-gray-600 text-sm">تأمين شامل</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">📱</div>
+                        <span class="text-gray-600 text-sm">دعم على مدار الساعة</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">💳</div>
+                        <span class="text-gray-600 text-sm">دفع سهل وآمن</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-sky-100 text-sky-600 px-4 py-2 rounded-full text-sm font-medium mb-4">آراء عملائنا</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-4">عملاؤنا يحبوننا ❤️</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">شوف إيش يقولون عنا اللي جربوا خدماتنا</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">"والله ما توقعت النتيجة تكون كذا! البيت صار يلمع، والريحة حلوة. شغلهم نظيف ومرتب، وأسعارهم معقولة. أنصحكم فيهم بقوة!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">👩</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">أم فهد</h4>
+                            <span class="text-gray-500">الرياض</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">"الصراحة خدمة ممتازة وسريعة. حجزت عبر الموقع وجاني الفريق في نفس اليوم. شباب محترمين ويشتغلون بضمير. الله يوفقهم!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">👨</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">أبو عبدالله</h4>
+                            <span class="text-gray-500">جدة</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-gray-100">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-yellow-400 text-xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">"كنت أدور شركة تنظف الكنب والسجاد، وجربت معتني. والله فرق السما عن الأرض! رجعوا لي الكنب جديد. شكراً معتني!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center">
+                            <span class="text-2xl">👩</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">نورة الشمري</h4>
+                            <span class="text-gray-500">الدمام</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg hero-pattern relative">
+        <!-- Dark overlay for better text visibility -->
+        <div class="absolute inset-0 bg-gradient-to-br from-sky-800/30 to-sky-900/40"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10" style="opacity: 1 !important; transform: none !important;">
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-6 drop-shadow-lg">جاهز تخلي بيتك يلمع؟ ✨</h2>
+            <p class="text-xl text-white mb-8 drop-shadow-md">احجز الحين واستفد من خصم 20% على أول طلب</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="tel:+966500000000" class="bg-white text-sky-600 px-8 py-4 rounded-full font-bold hover:bg-yellow-300 transition transform hover:scale-105 flex items-center gap-2">
+                    <span>📞</span> اتصل الحين
+                </a>
+                <a href="https://wa.me/966500000000" class="bg-green-500 text-white px-8 py-4 rounded-full font-bold hover:bg-green-600 transition transform hover:scale-105 flex items-center gap-2">
+                    <span>💬</span> واتساب
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <span class="inline-block bg-sky-100 text-sky-600 px-4 py-2 rounded-full text-sm font-medium mb-4">تواصل معنا</span>
+                    <h2 class="text-4xl font-black text-gray-900 mb-6">نسعد بخدمتك</h2>
+                    <p class="text-xl text-gray-600 mb-8">تبي تستفسر أو تحجز؟ تواصل معنا بأي طريقة تناسبك</p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">📍</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">العنوان</h4>
+                                <p class="text-gray-600">الرياض، حي العليا، شارع الملك فهد</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">📞</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">الجوال</h4>
+                                <p class="text-gray-600" dir="ltr">+966 50 000 0000</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">✉️</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">البريد الإلكتروني</h4>
+                                <p class="text-gray-600">info@mo3tani.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">🕐</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">ساعات العمل</h4>
+                                <p class="text-gray-600">السبت - الخميس: 8 صباحاً - 10 مساءً</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-3xl p-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">احجز موعدك الحين</h3>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <input type="text" placeholder="الاسم الكريم" class="w-full px-4 py-4 rounded-xl border border-gray-200 focus:outline-none focus:border-sky-500 transition" required>
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="رقم الجوال" class="w-full px-4 py-4 rounded-xl border border-gray-200 focus:outline-none focus:border-sky-500 transition" required>
+                        </div>
+                        <div>
+                            <select class="w-full px-4 py-4 rounded-xl border border-gray-200 focus:outline-none focus:border-sky-500 transition bg-white" required>
+                                <option value="">اختر الخدمة</option>
+                                <option value="home">تنظيف المنازل</option>
+                                <option value="office">تنظيف المكاتب</option>
+                                <option value="sofa">تنظيف الكنب والسجاد</option>
+                                <option value="glass">تنظيف الواجهات والزجاج</option>
+                                <option value="ac">تنظيف المكيفات</option>
+                                <option value="tank">تنظيف الخزانات</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea placeholder="تفاصيل إضافية..." rows="4" class="w-full px-4 py-4 rounded-xl border border-gray-200 focus:outline-none focus:border-sky-500 transition resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full gradient-bg text-white py-4 rounded-xl font-bold hover:opacity-90 transition transform hover:scale-[1.02]">
+                            أرسل الطلب 🚀
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center">
+                            <span class="text-2xl">✨</span>
+                        </div>
+                        <span class="text-2xl font-bold">معتني</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">شركة سعودية رائدة في مجال خدمات التنظيف الاحترافية. نسعى لتقديم أفضل تجربة تنظيف لعملائنا الكرام.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#services" class="hover:text-white transition">خدماتنا</a></li>
+                        <li><a href="#features" class="hover:text-white transition">مميزاتنا</a></li>
+                        <li><a href="#testimonials" class="hover:text-white transition">آراء العملاء</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">خدماتنا</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">تنظيف المنازل</a></li>
+                        <li><a href="#" class="hover:text-white transition">تنظيف المكاتب</a></li>
+                        <li><a href="#" class="hover:text-white transition">تنظيف الكنب</a></li>
+                        <li><a href="#" class="hover:text-white transition">تنظيف المكيفات</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">تابعنا</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-sky-600 transition">
+                            <span class="text-xl">📘</span>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-sky-600 transition">
+                            <span class="text-xl">📸</span>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-sky-600 transition">
+                            <span class="text-xl">🐦</span>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-600 transition">
+                            <span class="text-xl">💬</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2024 معتني. جميع الحقوق محفوظة 🇸🇦</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('شكراً لك! تم استلام طلبك وسنتواصل معك قريباً إن شاء الله 🙏');
+            this.reset();
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+        
+        // Exclude hero and CTA sections from animation
+        document.querySelectorAll('#services > div, #features > div, #testimonials > div, #contact > div').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
